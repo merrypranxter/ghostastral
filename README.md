@@ -1,0 +1,2 @@
+# ghostastral
+Ghosts theosophical cosmology 
